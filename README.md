@@ -7,7 +7,7 @@
 ## Preview
 
 ### Meeting Overview & Insights
-![MeetBrief AI Meeting Overview](assets/meeting_overview.jpg)
+![MeetBrief AI Meeting Overview](assets/meeting_overview.png)
 
 ### AI Chat with Meeting Transcript (RAG)
 ![MeetBrief AI Chat](assets/ai_chat.png)
@@ -113,4 +113,3 @@ python main.py
 - **Speech-to-Text:** OpenAI Whisper, Sarvam AI
 - **Vector Store & Embeddings:** ChromaDB, Sentence-Transformers (`all-MiniLM-L6-v2`)
 - **Media Processing:** `yt-dlp`, `pydub`, FFmpeg
-
